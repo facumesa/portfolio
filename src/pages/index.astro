@@ -37,7 +37,7 @@ import '../styles/global.css';
                 Proyectos Destacados
               </h2>
               <p class="text-base text-neutral-400 mt-2">
-                Sistemas backend, soluciones enterprise y algoritmos de bajo nivel.
+                Aplicaciones full stack, juegos web y proyectos de algoritmos y estructuras de datos.
               </p>
             </div>
             <span class="text-xs font-mono text-neutral-500">01 / 03</span>
@@ -105,10 +105,16 @@ import '../styles/global.css';
                       <span class="group-hover/link:translate-x-1 transition-transform">→</span>
                     </a>
                   )}
+                  {p.repositorios?.map(repo => (
+                    <a href={repo.url} target="_blank" rel="noreferrer" class="text-neutral-300 hover:text-white transition-colors flex items-center gap-2 group/link">
+                      <span>{repo.nombre} en GitHub</span>
+                      <span aria-hidden="true" class="group-hover/link:translate-x-1 transition-transform">→</span>
+                    </a>
+                  ))}
                   {p.linkDemo && (
                     <a href={p.linkDemo} target="_blank" class="text-emerald-400 hover:text-emerald-300 transition-colors flex items-center gap-2 group/link">
                       <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-                      <span>Probar App Deployada</span>
+                      <span>Probar aplicación</span>
                       <span class="group-hover/link:translate-x-1 transition-transform">→</span>
                     </a>
                   )}

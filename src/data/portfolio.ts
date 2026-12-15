@@ -85,7 +85,7 @@ export const proyectosIA = [{
 }];
 
 export const habilidades = [
-  { categoria: "Lenguajes y backend", items: ["C# / .NET 10", "Java / Spring Boot", "JavaScript", "Node.js / Express", "PHP / Laravel", "APIs REST", "Server-Sent Events (SSE)"] },
+  { categoria: "Lenguajes y backend", items: ["C# / .NET 10", "Java / Spring Boot", "JavaScript", "Node.js / Express", "APIs REST", "Server-Sent Events (SSE)"] },
   { categoria: "Datos, servicios y despliegue", items: ["SQL Server / Entity Framework Core", "MongoDB", "Google Gemini", "Cloudinary", "Open-Meteo", "Docker", "Vercel / Render"] },
   { categoria: "Frontend y herramientas", items: ["React / Redux Toolkit", "Astro", "Tailwind CSS", "Git / GitHub", "Postman / Swagger"] },
 ];
